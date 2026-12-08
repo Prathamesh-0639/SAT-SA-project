@@ -1,0 +1,7 @@
+asset_id,entity_id,asset_name,criticality,expected_telemetry_feed,finding,risk_level
+ASSET-004,ENTITY_A,SERVER-004,Low,System Logs,Missing Telemetry,Low
+ASSET-014,ENTITY_A,SERVER-014,Medium,System Logs,Missing Telemetry,Medium
+ASSET-015,ENTITY_C,SERVER-015,Critical,System Logs,Missing Telemetry,Critical
+ASSET-017,ENTITY_A,SERVER-017,Medium,System Logs,Missing Telemetry,Medium
+ASSET-020,ENTITY_A,SERVER-020,High,System Logs,Missing Telemetry,High
+ASSET-023,ENTITY_C,SERVER-023,Low,System Logs,Missing Telemetry,Low

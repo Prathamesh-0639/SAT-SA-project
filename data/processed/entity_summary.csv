@@ -1,0 +1,4 @@
+entity_id,total_findings,average_risk,highest_risk
+ENTITY_A,38,67.76315789473684,90
+ENTITY_B,27,70.74074074074075,90
+ENTITY_C,43,69.88372093023256,95

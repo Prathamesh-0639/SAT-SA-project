@@ -1,0 +1,109 @@
+case_id,asset_id,entity_id,source,finding,risk_score,risk_level,evidence
+,ASSET-015,ENTITY_C,Negative Space,Missing Telemetry,95,Critical,Expected telemetry record not found for asset
+SOC-020,,ENTITY_A,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-065,,ENTITY_C,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-014,,ENTITY_C,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-024,,ENTITY_B,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-066,,ENTITY_B,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-019,,ENTITY_A,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-080,,ENTITY_B,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-087,,ENTITY_C,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-099,,ENTITY_B,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-051,,ENTITY_C,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-006,,ENTITY_C,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+SOC-026,,ENTITY_A,Execution Gap,Missing Escalation,90,Critical,Critical case has no escalation record
+,ASSET-020,ENTITY_A,Negative Space,Missing Telemetry,85,High,Expected telemetry record not found for asset
+SOC-046,,ENTITY_B,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-042,,ENTITY_A,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-005,,ENTITY_A,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-017,,ENTITY_A,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-030,,ENTITY_B,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-025,,ENTITY_C,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-020,,ENTITY_A,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-024,,ENTITY_B,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-072,,ENTITY_C,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-066,,ENTITY_B,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-053,,ENTITY_C,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-049,,ENTITY_C,Execution Gap,Missing Investigation,80,High,Investigation notes are empty
+SOC-031,,ENTITY_C,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-034,,ENTITY_B,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-024,,ENTITY_B,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-022,,ENTITY_A,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-019,,ENTITY_A,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-017,,ENTITY_A,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-014,,ENTITY_C,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-012,,ENTITY_A,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-025,,ENTITY_C,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-030,,ENTITY_B,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-049,,ENTITY_C,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-050,,ENTITY_C,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-009,,ENTITY_C,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-011,,ENTITY_B,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-001,,ENTITY_C,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-002,,ENTITY_C,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-003,,ENTITY_A,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-007,,ENTITY_C,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-097,,ENTITY_C,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-096,,ENTITY_C,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-074,,ENTITY_C,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-085,,ENTITY_B,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-086,,ENTITY_A,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-088,,ENTITY_B,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-089,,ENTITY_A,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-091,,ENTITY_C,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-072,,ENTITY_C,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-070,,ENTITY_A,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-053,,ENTITY_C,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-056,,ENTITY_A,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-057,,ENTITY_A,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-059,,ENTITY_B,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-065,,ENTITY_C,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-068,,ENTITY_C,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-043,,ENTITY_A,Execution Gap,Rapid Closure,70,High,9.0 seconds
+SOC-039,,ENTITY_B,Execution Gap,Rapid Closure,70,High,4.0 seconds
+SOC-037,,ENTITY_B,Execution Gap,Rapid Closure,70,High,7.0 seconds
+SOC-035,,ENTITY_C,Execution Gap,Rapid Closure,70,High,9.0 seconds
+,ASSET-017,ENTITY_A,Negative Space,Missing Telemetry,65,Medium,Expected telemetry record not found for asset
+,ASSET-014,ENTITY_A,Negative Space,Missing Telemetry,65,Medium,Expected telemetry record not found for asset
+SOC-003,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-004,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-007,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-008,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-012,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-019,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-026,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-028,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-029,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-031,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-062,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-059,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-058,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-056,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-055,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-051,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-050,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-048,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-044,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-043,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-041,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-039,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-038,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-037,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-036,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-033,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-097,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-098,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,OK
+SOC-089,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-096,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-086,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-084,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-080,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-083,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-074,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-065,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-079,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-077,,ENTITY_A,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+SOC-064,,ENTITY_B,Execution Gap,Superficial Investigation,60,Medium,No suspicious activity found
+SOC-063,,ENTITY_C,Execution Gap,Superficial Investigation,60,Medium,Issue resolved
+,ASSET-004,ENTITY_A,Negative Space,Missing Telemetry,40,Low,Expected telemetry record not found for asset
+,ASSET-023,ENTITY_C,Negative Space,Missing Telemetry,40,Low,Expected telemetry record not found for asset
